@@ -1,0 +1,7 @@
+supplier_id,supplier_name,country,lead_time_days,reliability_score
+SUP-01,Apex ElectroTech Ltd,Taiwan,14,0.96
+SUP-02,Nordic HomeGoods GmbH,Germany,18,0.94
+SUP-03,Pacific Apparel Co,Vietnam,21,0.91
+SUP-04,ErgoWork Manufacturing,USA,7,0.98
+SUP-05,Summit Athletics Supply,South Korea,16,0.93
+SUP-06,GlobalRoast Appliances,Italy,19,0.95

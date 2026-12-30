@@ -1,0 +1,251 @@
+customer_id,customer_name,email,segment,loyalty_tier,acquisition_channel,country,region,city,signup_date
+CU-0001,Zara Kim,zara.kim.1@example.com,Consumer,Bronze,Paid Social,USA,North America,New York,2024-10-08
+CU-0002,Daniel Kim,daniel.kim.2@example.com,Corporate,Silver,Organic Search,Japan,Asia Pacific,Tokyo,2024-03-30
+CU-0003,Ava Johnson,ava.johnson.3@example.com,Corporate,Gold,Organic Search,Canada,North America,Toronto,2024-08-26
+CU-0004,Aria Miller,aria.miller.4@example.com,Consumer,Silver,In-Store,Japan,Asia Pacific,Tokyo,2025-03-05
+CU-0005,Isabella Patel,isabella.patel.5@example.com,Consumer,Silver,Paid Social,USA,North America,Chicago,2025-03-08
+CU-0006,Olivia Anderson,olivia.anderson.6@example.com,Corporate,Bronze,Email,USA,North America,Seattle,2024-04-04
+CU-0007,Amelia Clark,amelia.clark.7@example.com,VIP,Platinum,Organic Search,UK,Europe,London,2024-02-14
+CU-0008,Elijah Johnson,elijah.johnson.8@example.com,VIP,Silver,In-Store,Japan,Asia Pacific,Tokyo,2024-10-27
+CU-0009,Olivia Hall,olivia.hall.9@example.com,VIP,Platinum,Email,USA,North America,Seattle,2024-02-16
+CU-0010,Noah Davis,noah.davis.10@example.com,Consumer,Silver,Email,USA,North America,Seattle,2025-01-24
+CU-0011,Ethan Taylor,ethan.taylor.11@example.com,VIP,Platinum,Organic Search,Germany,Europe,Berlin,2024-08-02
+CU-0012,Chloe Lewis,chloe.lewis.12@example.com,VIP,Platinum,Referral,USA,North America,Chicago,2025-06-30
+CU-0013,Elijah Wilson,elijah.wilson.13@example.com,VIP,Platinum,Organic Search,Japan,Asia Pacific,Tokyo,2024-08-12
+CU-0014,Mason Smith,mason.smith.14@example.com,Consumer,Bronze,Paid Social,Germany,Europe,Berlin,2025-02-14
+CU-0015,Benjamin Hall,benjamin.hall.15@example.com,VIP,Platinum,Referral,Germany,Europe,Berlin,2024-08-05
+CU-0016,Sophia Wilson,sophia.wilson.16@example.com,VIP,Platinum,Email,USA,North America,Chicago,2024-09-09
+CU-0017,Daniel Jones,daniel.jones.17@example.com,Corporate,Silver,Paid Social,France,Europe,Paris,2025-08-20
+CU-0018,Sophia Williams,sophia.williams.18@example.com,Consumer,Bronze,Paid Social,Singapore,Asia Pacific,Singapore,2024-04-03
+CU-0019,Zara Chen,zara.chen.19@example.com,Corporate,Silver,In-Store,France,Europe,Paris,2024-03-06
+CU-0020,James Williams,james.williams.20@example.com,Consumer,Platinum,Organic Search,UK,Europe,London,2025-07-20
+CU-0021,Rohan Brown,rohan.brown.21@example.com,Consumer,Silver,Referral,UK,Europe,London,2024-12-14
+CU-0022,Ethan Lee,ethan.lee.22@example.com,Corporate,Bronze,In-Store,USA,North America,New York,2024-09-26
+CU-0023,Emma Lewis,emma.lewis.23@example.com,Corporate,Bronze,Paid Social,UK,Europe,London,2025-06-03
+CU-0024,Amelia Chen,amelia.chen.24@example.com,Consumer,Gold,Email,Japan,Asia Pacific,Tokyo,2025-06-27
+CU-0025,Evelyn Patel,evelyn.patel.25@example.com,Consumer,Bronze,Organic Search,USA,North America,Seattle,2025-01-06
+CU-0026,Mason Jones,mason.jones.26@example.com,VIP,Platinum,Organic Search,USA,North America,Seattle,2024-03-28
+CU-0027,Aria Garcia,aria.garcia.27@example.com,Corporate,Bronze,Email,USA,North America,Chicago,2025-05-01
+CU-0028,Aiden Clark,aiden.clark.28@example.com,Corporate,Platinum,Paid Social,France,Europe,Paris,2024-08-04
+CU-0029,Amina Martinez,amina.martinez.29@example.com,Corporate,Gold,Referral,France,Europe,Paris,2025-01-17
+CU-0030,Emma Davis,emma.davis.30@example.com,Consumer,Bronze,In-Store,Canada,North America,Toronto,2024-03-06
+CU-0031,Aria Davis,aria.davis.31@example.com,Consumer,Bronze,Organic Search,Australia,Asia Pacific,Sydney,2024-08-13
+CU-0032,Mason Johnson,mason.johnson.32@example.com,Consumer,Gold,Paid Social,USA,North America,New York,2024-12-04
+CU-0033,Isabella Walker,isabella.walker.33@example.com,Corporate,Bronze,In-Store,Singapore,Asia Pacific,Singapore,2024-08-07
+CU-0034,Benjamin Khan,benjamin.khan.34@example.com,Corporate,Bronze,Organic Search,Canada,North America,Toronto,2025-04-29
+CU-0035,Emma Walker,emma.walker.35@example.com,Corporate,Silver,Referral,France,Europe,Paris,2024-12-28
+CU-0036,Daniel Smith,daniel.smith.36@example.com,Corporate,Platinum,Email,USA,North America,Seattle,2024-03-03
+CU-0037,Emma Davis,emma.davis.37@example.com,Corporate,Silver,Paid Social,Canada,North America,Toronto,2024-07-13
+CU-0038,Harper Chen,harper.chen.38@example.com,Consumer,Bronze,Referral,UK,Europe,London,2025-04-18
+CU-0039,Aria Kim,aria.kim.39@example.com,Consumer,Bronze,Paid Social,USA,North America,New York,2025-07-07
+CU-0040,Ethan Moore,ethan.moore.40@example.com,Consumer,Silver,Organic Search,Singapore,Asia Pacific,Singapore,2025-05-07
+CU-0041,Ethan Hernandez,ethan.hernandez.41@example.com,Consumer,Silver,Email,USA,North America,New York,2025-02-03
+CU-0042,Harper Hall,harper.hall.42@example.com,Consumer,Bronze,Email,Japan,Asia Pacific,Tokyo,2025-05-13
+CU-0043,Olivia Smith,olivia.smith.43@example.com,Consumer,Platinum,Email,Australia,Asia Pacific,Sydney,2025-07-09
+CU-0044,Liam Smith,liam.smith.44@example.com,Corporate,Gold,Paid Social,Australia,Asia Pacific,Sydney,2025-05-03
+CU-0045,Liam Williams,liam.williams.45@example.com,Consumer,Gold,Organic Search,USA,North America,Seattle,2024-07-09
+CU-0046,Rohan Davis,rohan.davis.46@example.com,Corporate,Bronze,In-Store,France,Europe,Paris,2024-05-02
+CU-0047,Chloe Smith,chloe.smith.47@example.com,Corporate,Platinum,In-Store,Australia,Asia Pacific,Sydney,2024-03-24
+CU-0048,Benjamin Williams,benjamin.williams.48@example.com,Consumer,Platinum,Email,Germany,Europe,Berlin,2024-09-24
+CU-0049,Mason Wilson,mason.wilson.49@example.com,VIP,Silver,Email,France,Europe,Paris,2024-05-14
+CU-0050,Noah Patel,noah.patel.50@example.com,Consumer,Bronze,In-Store,Singapore,Asia Pacific,Singapore,2025-07-30
+CU-0051,Olivia Williams,olivia.williams.51@example.com,Consumer,Bronze,Paid Social,UK,Europe,London,2024-05-15
+CU-0052,Amelia Martinez,amelia.martinez.52@example.com,Corporate,Platinum,Email,USA,North America,Chicago,2025-03-24
+CU-0053,Chloe Lewis,chloe.lewis.53@example.com,VIP,Silver,Organic Search,Japan,Asia Pacific,Tokyo,2024-01-09
+CU-0054,Sophia Wilson,sophia.wilson.54@example.com,VIP,Platinum,Email,USA,North America,Seattle,2024-04-19
+CU-0055,Lucas Clark,lucas.clark.55@example.com,Consumer,Platinum,Email,Canada,North America,Toronto,2024-12-17
+CU-0056,Aiden Khan,aiden.khan.56@example.com,Consumer,Platinum,Referral,UK,Europe,London,2024-02-22
+CU-0057,Isabella Smith,isabella.smith.57@example.com,Consumer,Platinum,Email,USA,North America,New York,2024-12-07
+CU-0058,Ethan Young,ethan.young.58@example.com,VIP,Platinum,Organic Search,Singapore,Asia Pacific,Singapore,2025-07-18
+CU-0059,Emma Johnson,emma.johnson.59@example.com,Consumer,Silver,In-Store,USA,North America,Chicago,2025-07-12
+CU-0060,Aria Garcia,aria.garcia.60@example.com,Consumer,Silver,Email,France,Europe,Paris,2024-05-10
+CU-0061,Liam Taylor,liam.taylor.61@example.com,VIP,Platinum,In-Store,Canada,North America,Toronto,2024-09-12
+CU-0062,Harper Clark,harper.clark.62@example.com,Consumer,Bronze,Referral,USA,North America,Chicago,2024-08-30
+CU-0063,Ava Chen,ava.chen.63@example.com,VIP,Bronze,Email,Germany,Europe,Berlin,2025-02-25
+CU-0064,Ethan Hall,ethan.hall.64@example.com,Consumer,Silver,Paid Social,USA,North America,Seattle,2025-01-26
+CU-0065,Olivia Lee,olivia.lee.65@example.com,Consumer,Bronze,Organic Search,Germany,Europe,Berlin,2024-11-08
+CU-0066,Rohan Miller,rohan.miller.66@example.com,Consumer,Bronze,Email,France,Europe,Paris,2024-12-02
+CU-0067,Amelia Lewis,amelia.lewis.67@example.com,VIP,Gold,Email,Japan,Asia Pacific,Tokyo,2025-02-13
+CU-0068,Ava Kim,ava.kim.68@example.com,Corporate,Silver,Organic Search,UK,Europe,London,2024-07-01
+CU-0069,Emma Clark,emma.clark.69@example.com,VIP,Silver,In-Store,France,Europe,Paris,2024-12-19
+CU-0070,Aiden Kim,aiden.kim.70@example.com,Consumer,Silver,Organic Search,France,Europe,Paris,2025-08-13
+CU-0071,Amina Moore,amina.moore.71@example.com,Corporate,Platinum,Paid Social,USA,North America,New York,2025-06-16
+CU-0072,Amelia Moore,amelia.moore.72@example.com,Corporate,Silver,Organic Search,USA,North America,Seattle,2024-12-04
+CU-0073,Daniel Martinez,daniel.martinez.73@example.com,VIP,Platinum,Referral,Japan,Asia Pacific,Tokyo,2024-11-12
+CU-0074,Amina Martinez,amina.martinez.74@example.com,Consumer,Silver,Referral,Japan,Asia Pacific,Tokyo,2024-05-10
+CU-0075,Rohan Young,rohan.young.75@example.com,Consumer,Silver,In-Store,USA,North America,Chicago,2025-08-05
+CU-0076,Ava Martinez,ava.martinez.76@example.com,Corporate,Gold,In-Store,UK,Europe,London,2024-08-03
+CU-0077,Zara Anderson,zara.anderson.77@example.com,Corporate,Platinum,Paid Social,Singapore,Asia Pacific,Singapore,2025-03-28
+CU-0078,Aiden Khan,aiden.khan.78@example.com,Consumer,Gold,In-Store,USA,North America,Chicago,2024-03-27
+CU-0079,Mia Johnson,mia.johnson.79@example.com,Consumer,Bronze,Paid Social,Canada,North America,Toronto,2024-11-13
+CU-0080,Ava Smith,ava.smith.80@example.com,Corporate,Bronze,Referral,Canada,North America,Toronto,2025-05-01
+CU-0081,Harper Lewis,harper.lewis.81@example.com,VIP,Silver,Referral,Australia,Asia Pacific,Sydney,2024-07-18
+CU-0082,Mason Garcia,mason.garcia.82@example.com,Corporate,Bronze,Paid Social,USA,North America,New York,2024-04-19
+CU-0083,Amina Williams,amina.williams.83@example.com,Corporate,Bronze,Organic Search,Singapore,Asia Pacific,Singapore,2024-02-21
+CU-0084,James Garcia,james.garcia.84@example.com,Corporate,Gold,Email,Singapore,Asia Pacific,Singapore,2025-06-27
+CU-0085,James Clark,james.clark.85@example.com,Corporate,Silver,Paid Social,Japan,Asia Pacific,Tokyo,2025-03-12
+CU-0086,Daniel Khan,daniel.khan.86@example.com,Consumer,Platinum,Email,Singapore,Asia Pacific,Singapore,2024-09-22
+CU-0087,Aiden Khan,aiden.khan.87@example.com,Corporate,Bronze,Email,Canada,North America,Toronto,2024-10-08
+CU-0088,Mason Wilson,mason.wilson.88@example.com,Corporate,Bronze,Paid Social,Germany,Europe,Berlin,2024-11-23
+CU-0089,Sophia Davis,sophia.davis.89@example.com,VIP,Platinum,Referral,France,Europe,Paris,2024-06-05
+CU-0090,Harper Anderson,harper.anderson.90@example.com,Corporate,Bronze,Paid Social,Japan,Asia Pacific,Tokyo,2025-04-22
+CU-0091,Harper Hernandez,harper.hernandez.91@example.com,Corporate,Silver,Referral,Australia,Asia Pacific,Sydney,2024-01-21
+CU-0092,Ava Taylor,ava.taylor.92@example.com,Corporate,Gold,In-Store,UK,Europe,London,2025-02-03
+CU-0093,Chloe Davis,chloe.davis.93@example.com,Consumer,Silver,Referral,Singapore,Asia Pacific,Singapore,2024-08-12
+CU-0094,Ava Hernandez,ava.hernandez.94@example.com,VIP,Platinum,Referral,Germany,Europe,Berlin,2025-02-18
+CU-0095,Sophia Clark,sophia.clark.95@example.com,Corporate,Gold,In-Store,Japan,Asia Pacific,Tokyo,2024-01-28
+CU-0096,Rohan Patel,rohan.patel.96@example.com,Consumer,Silver,Paid Social,USA,North America,Seattle,2025-03-14
+CU-0097,Liam Wilson,liam.wilson.97@example.com,Consumer,Silver,Email,France,Europe,Paris,2024-12-01
+CU-0098,Mia Hernandez,mia.hernandez.98@example.com,Consumer,Bronze,Referral,UK,Europe,London,2025-03-07
+CU-0099,Ava Young,ava.young.99@example.com,Consumer,Bronze,Organic Search,Japan,Asia Pacific,Tokyo,2024-02-23
+CU-0100,Zara Smith,zara.smith.100@example.com,Consumer,Bronze,In-Store,USA,North America,New York,2024-09-10
+CU-0101,Sophia Davis,sophia.davis.101@example.com,VIP,Platinum,Paid Social,USA,North America,Chicago,2025-04-29
+CU-0102,James Hall,james.hall.102@example.com,Consumer,Gold,In-Store,UK,Europe,London,2025-01-12
+CU-0103,Daniel Hall,daniel.hall.103@example.com,Consumer,Bronze,In-Store,USA,North America,Seattle,2024-06-16
+CU-0104,Ava Martinez,ava.martinez.104@example.com,Corporate,Platinum,Paid Social,Australia,Asia Pacific,Sydney,2025-01-19
+CU-0105,Noah Jones,noah.jones.105@example.com,VIP,Platinum,In-Store,Canada,North America,Toronto,2024-04-14
+CU-0106,Emma Jones,emma.jones.106@example.com,Corporate,Silver,Email,USA,North America,New York,2024-12-21
+CU-0107,Noah Williams,noah.williams.107@example.com,Corporate,Silver,Organic Search,Germany,Europe,Berlin,2024-01-13
+CU-0108,Harper Taylor,harper.taylor.108@example.com,Corporate,Bronze,In-Store,Singapore,Asia Pacific,Singapore,2024-06-05
+CU-0109,Zara Wilson,zara.wilson.109@example.com,Corporate,Silver,Referral,Australia,Asia Pacific,Sydney,2025-07-05
+CU-0110,Daniel Jones,daniel.jones.110@example.com,Consumer,Bronze,Email,UK,Europe,London,2024-11-26
+CU-0111,James Davis,james.davis.111@example.com,Corporate,Platinum,Referral,Singapore,Asia Pacific,Singapore,2025-08-06
+CU-0112,Mia Patel,mia.patel.112@example.com,Consumer,Silver,Paid Social,Singapore,Asia Pacific,Singapore,2024-11-28
+CU-0113,Amelia Wilson,amelia.wilson.113@example.com,Corporate,Platinum,Email,Germany,Europe,Berlin,2024-10-13
+CU-0114,Aria Patel,aria.patel.114@example.com,Consumer,Bronze,Referral,Japan,Asia Pacific,Tokyo,2024-07-14
+CU-0115,Evelyn Brown,evelyn.brown.115@example.com,VIP,Silver,Organic Search,Canada,North America,Toronto,2025-05-02
+CU-0116,Noah Martinez,noah.martinez.116@example.com,VIP,Platinum,In-Store,Canada,North America,Toronto,2025-02-18
+CU-0117,Amelia Khan,amelia.khan.117@example.com,Consumer,Silver,In-Store,Japan,Asia Pacific,Tokyo,2025-06-27
+CU-0118,Mia Taylor,mia.taylor.118@example.com,Consumer,Silver,Paid Social,Singapore,Asia Pacific,Singapore,2024-10-04
+CU-0119,Emma Young,emma.young.119@example.com,Consumer,Platinum,In-Store,Canada,North America,Toronto,2024-11-19
+CU-0120,Amina Chen,amina.chen.120@example.com,VIP,Platinum,In-Store,Canada,North America,Toronto,2024-08-09
+CU-0121,Aiden Clark,aiden.clark.121@example.com,Consumer,Silver,Paid Social,UK,Europe,London,2024-04-12
+CU-0122,Amelia Chen,amelia.chen.122@example.com,VIP,Platinum,Email,UK,Europe,London,2024-01-15
+CU-0123,Liam Smith,liam.smith.123@example.com,VIP,Platinum,Referral,Japan,Asia Pacific,Tokyo,2024-10-26
+CU-0124,Emma Patel,emma.patel.124@example.com,Corporate,Silver,Referral,Australia,Asia Pacific,Sydney,2024-10-18
+CU-0125,Mia Chen,mia.chen.125@example.com,Corporate,Bronze,Organic Search,USA,North America,New York,2024-09-15
+CU-0126,Elijah Khan,elijah.khan.126@example.com,VIP,Bronze,Paid Social,USA,North America,Seattle,2025-08-13
+CU-0127,Benjamin Martinez,benjamin.martinez.127@example.com,Consumer,Gold,Referral,USA,North America,Seattle,2024-09-11
+CU-0128,Chloe Clark,chloe.clark.128@example.com,Corporate,Silver,Referral,Australia,Asia Pacific,Sydney,2024-08-19
+CU-0129,James Martinez,james.martinez.129@example.com,Consumer,Gold,In-Store,Australia,Asia Pacific,Sydney,2025-03-15
+CU-0130,Liam Clark,liam.clark.130@example.com,VIP,Platinum,Organic Search,USA,North America,Seattle,2024-07-31
+CU-0131,Ethan Davis,ethan.davis.131@example.com,Consumer,Bronze,Organic Search,USA,North America,Chicago,2025-07-19
+CU-0132,Harper Lee,harper.lee.132@example.com,Consumer,Bronze,Paid Social,Australia,Asia Pacific,Sydney,2025-04-26
+CU-0133,Lucas Hall,lucas.hall.133@example.com,Consumer,Platinum,Paid Social,UK,Europe,London,2025-04-09
+CU-0134,Isabella Lewis,isabella.lewis.134@example.com,Corporate,Bronze,In-Store,Australia,Asia Pacific,Sydney,2024-07-21
+CU-0135,Mason Lewis,mason.lewis.135@example.com,Consumer,Bronze,Organic Search,USA,North America,Chicago,2024-09-29
+CU-0136,Ethan Martinez,ethan.martinez.136@example.com,Consumer,Silver,Organic Search,Australia,Asia Pacific,Sydney,2025-08-05
+CU-0137,James Hall,james.hall.137@example.com,Consumer,Gold,In-Store,UK,Europe,London,2025-02-16
+CU-0138,Evelyn Lee,evelyn.lee.138@example.com,Corporate,Platinum,Email,USA,North America,Seattle,2024-02-10
+CU-0139,Chloe Wilson,chloe.wilson.139@example.com,Consumer,Platinum,In-Store,USA,North America,New York,2024-04-03
+CU-0140,Benjamin Patel,benjamin.patel.140@example.com,Consumer,Bronze,Referral,UK,Europe,London,2025-08-13
+CU-0141,Aiden Lewis,aiden.lewis.141@example.com,Consumer,Gold,Referral,Singapore,Asia Pacific,Singapore,2024-10-11
+CU-0142,Zara Khan,zara.khan.142@example.com,Consumer,Silver,Email,USA,North America,Seattle,2025-04-26
+CU-0143,Mia Walker,mia.walker.143@example.com,Consumer,Silver,Referral,USA,North America,Seattle,2024-06-13
+CU-0144,Lucas Walker,lucas.walker.144@example.com,Consumer,Silver,Organic Search,France,Europe,Paris,2025-07-17
+CU-0145,Mia Wilson,mia.wilson.145@example.com,Corporate,Gold,Organic Search,Germany,Europe,Berlin,2024-04-28
+CU-0146,Rohan Brown,rohan.brown.146@example.com,Consumer,Bronze,In-Store,Singapore,Asia Pacific,Singapore,2025-02-27
+CU-0147,Amelia Clark,amelia.clark.147@example.com,Consumer,Bronze,Email,Singapore,Asia Pacific,Singapore,2025-03-28
+CU-0148,Aria Garcia,aria.garcia.148@example.com,VIP,Platinum,Organic Search,UK,Europe,London,2025-03-24
+CU-0149,Zara Clark,zara.clark.149@example.com,Consumer,Gold,Organic Search,Canada,North America,Toronto,2024-06-11
+CU-0150,Aria Moore,aria.moore.150@example.com,Consumer,Silver,Organic Search,USA,North America,Seattle,2024-08-18
+CU-0151,Zara Garcia,zara.garcia.151@example.com,Corporate,Platinum,Email,Singapore,Asia Pacific,Singapore,2024-10-25
+CU-0152,Harper Khan,harper.khan.152@example.com,Corporate,Gold,Paid Social,Singapore,Asia Pacific,Singapore,2024-09-06
+CU-0153,Elijah Miller,elijah.miller.153@example.com,VIP,Bronze,Email,Australia,Asia Pacific,Sydney,2025-06-04
+CU-0154,Harper Anderson,harper.anderson.154@example.com,Consumer,Silver,Email,Japan,Asia Pacific,Tokyo,2024-09-30
+CU-0155,Benjamin Jones,benjamin.jones.155@example.com,Corporate,Gold,Referral,Singapore,Asia Pacific,Singapore,2024-06-01
+CU-0156,Amelia Anderson,amelia.anderson.156@example.com,Corporate,Silver,Email,Japan,Asia Pacific,Tokyo,2025-07-10
+CU-0157,Olivia Hall,olivia.hall.157@example.com,Corporate,Bronze,Referral,Canada,North America,Toronto,2025-08-08
+CU-0158,Liam Anderson,liam.anderson.158@example.com,Corporate,Platinum,Paid Social,Singapore,Asia Pacific,Singapore,2025-01-25
+CU-0159,Evelyn Smith,evelyn.smith.159@example.com,Corporate,Silver,Organic Search,USA,North America,Chicago,2025-05-29
+CU-0160,James Kim,james.kim.160@example.com,Consumer,Platinum,Paid Social,Japan,Asia Pacific,Tokyo,2025-04-12
+CU-0161,Harper Lewis,harper.lewis.161@example.com,Corporate,Silver,Email,USA,North America,Chicago,2024-03-17
+CU-0162,Chloe Hall,chloe.hall.162@example.com,Consumer,Platinum,In-Store,France,Europe,Paris,2024-03-23
+CU-0163,Elijah Anderson,elijah.anderson.163@example.com,Consumer,Gold,Organic Search,Singapore,Asia Pacific,Singapore,2025-07-08
+CU-0164,Mason Lewis,mason.lewis.164@example.com,VIP,Platinum,Organic Search,UK,Europe,London,2024-08-20
+CU-0165,Zara Hall,zara.hall.165@example.com,Consumer,Platinum,Email,USA,North America,Seattle,2025-03-30
+CU-0166,Ava Smith,ava.smith.166@example.com,Consumer,Silver,Email,Germany,Europe,Berlin,2024-02-27
+CU-0167,Harper Garcia,harper.garcia.167@example.com,Corporate,Gold,Paid Social,Canada,North America,Toronto,2025-06-27
+CU-0168,Ethan Chen,ethan.chen.168@example.com,Corporate,Platinum,Paid Social,USA,North America,Seattle,2025-01-26
+CU-0169,Evelyn Jones,evelyn.jones.169@example.com,Corporate,Platinum,Email,USA,North America,Chicago,2024-08-25
+CU-0170,James Wilson,james.wilson.170@example.com,Consumer,Platinum,In-Store,USA,North America,New York,2025-04-21
+CU-0171,Ethan Johnson,ethan.johnson.171@example.com,Corporate,Silver,Referral,Singapore,Asia Pacific,Singapore,2024-12-19
+CU-0172,Amina Wilson,amina.wilson.172@example.com,Consumer,Silver,Referral,Singapore,Asia Pacific,Singapore,2024-11-05
+CU-0173,Emma Davis,emma.davis.173@example.com,Consumer,Gold,Email,France,Europe,Paris,2025-08-08
+CU-0174,Amina Martinez,amina.martinez.174@example.com,Consumer,Bronze,In-Store,USA,North America,New York,2025-02-09
+CU-0175,Rohan Young,rohan.young.175@example.com,Consumer,Bronze,In-Store,USA,North America,New York,2025-05-23
+CU-0176,Amelia Davis,amelia.davis.176@example.com,VIP,Platinum,Paid Social,Canada,North America,Toronto,2024-09-13
+CU-0177,Zara Kim,zara.kim.177@example.com,Corporate,Bronze,In-Store,USA,North America,New York,2024-11-12
+CU-0178,Amelia Young,amelia.young.178@example.com,Consumer,Silver,Referral,USA,North America,Chicago,2024-04-02
+CU-0179,Ethan Miller,ethan.miller.179@example.com,Consumer,Gold,In-Store,USA,North America,Chicago,2025-07-06
+CU-0180,Isabella Chen,isabella.chen.180@example.com,Consumer,Platinum,Email,UK,Europe,London,2025-05-08
+CU-0181,Emma Lee,emma.lee.181@example.com,Consumer,Platinum,Referral,USA,North America,Seattle,2024-05-24
+CU-0182,Aria Taylor,aria.taylor.182@example.com,Consumer,Silver,In-Store,USA,North America,Seattle,2025-02-08
+CU-0183,Emma Lee,emma.lee.183@example.com,Corporate,Silver,Email,Germany,Europe,Berlin,2024-09-25
+CU-0184,Emma Walker,emma.walker.184@example.com,Consumer,Gold,In-Store,Canada,North America,Toronto,2025-04-27
+CU-0185,Mia Clark,mia.clark.185@example.com,VIP,Platinum,Email,Canada,North America,Toronto,2024-03-05
+CU-0186,Zara Moore,zara.moore.186@example.com,Consumer,Bronze,Email,USA,North America,Seattle,2024-05-23
+CU-0187,Evelyn Kim,evelyn.kim.187@example.com,Corporate,Bronze,Referral,USA,North America,Seattle,2024-08-28
+CU-0188,James Taylor,james.taylor.188@example.com,Corporate,Platinum,Paid Social,Japan,Asia Pacific,Tokyo,2025-03-05
+CU-0189,Harper Lewis,harper.lewis.189@example.com,Corporate,Silver,Email,USA,North America,Seattle,2025-05-16
+CU-0190,Liam Hall,liam.hall.190@example.com,Corporate,Silver,Paid Social,Germany,Europe,Berlin,2024-08-10
+CU-0191,Amelia Kim,amelia.kim.191@example.com,VIP,Platinum,Referral,Germany,Europe,Berlin,2025-07-11
+CU-0192,Isabella Miller,isabella.miller.192@example.com,Consumer,Platinum,Paid Social,USA,North America,Seattle,2025-04-10
+CU-0193,Zara Lewis,zara.lewis.193@example.com,Consumer,Silver,Paid Social,Australia,Asia Pacific,Sydney,2024-01-22
+CU-0194,Sophia Jones,sophia.jones.194@example.com,Corporate,Bronze,In-Store,Canada,North America,Toronto,2024-03-11
+CU-0195,Olivia Davis,olivia.davis.195@example.com,Corporate,Bronze,Email,Germany,Europe,Berlin,2024-05-31
+CU-0196,Sophia Garcia,sophia.garcia.196@example.com,Consumer,Bronze,Organic Search,Japan,Asia Pacific,Tokyo,2024-09-13
+CU-0197,Sophia Patel,sophia.patel.197@example.com,Corporate,Silver,Organic Search,Germany,Europe,Berlin,2024-08-31
+CU-0198,Ethan Wilson,ethan.wilson.198@example.com,VIP,Platinum,Organic Search,USA,North America,New York,2024-05-09
+CU-0199,Daniel Johnson,daniel.johnson.199@example.com,Consumer,Gold,In-Store,Singapore,Asia Pacific,Singapore,2025-04-04
+CU-0200,Emma Lee,emma.lee.200@example.com,Corporate,Bronze,In-Store,Japan,Asia Pacific,Tokyo,2024-08-14
+CU-0201,Lucas Lee,lucas.lee.201@example.com,Corporate,Silver,Referral,USA,North America,New York,2024-03-03
+CU-0202,Rohan Kim,rohan.kim.202@example.com,Consumer,Bronze,Email,Singapore,Asia Pacific,Singapore,2025-03-30
+CU-0203,Chloe Garcia,chloe.garcia.203@example.com,Consumer,Gold,In-Store,USA,North America,Seattle,2024-05-09
+CU-0204,Aria Hall,aria.hall.204@example.com,Corporate,Gold,Email,Germany,Europe,Berlin,2025-01-25
+CU-0205,James Williams,james.williams.205@example.com,Consumer,Platinum,Organic Search,Australia,Asia Pacific,Sydney,2025-03-16
+CU-0206,Zara Lewis,zara.lewis.206@example.com,Corporate,Silver,Paid Social,Japan,Asia Pacific,Tokyo,2024-08-08
+CU-0207,Harper Anderson,harper.anderson.207@example.com,Corporate,Platinum,Organic Search,Singapore,Asia Pacific,Singapore,2025-02-12
+CU-0208,Mia Moore,mia.moore.208@example.com,Consumer,Bronze,Referral,Germany,Europe,Berlin,2024-09-18
+CU-0209,Noah Johnson,noah.johnson.209@example.com,Corporate,Bronze,Email,USA,North America,Seattle,2024-04-05
+CU-0210,Sophia Brown,sophia.brown.210@example.com,Corporate,Gold,Email,USA,North America,New York,2025-08-23
+CU-0211,Rohan Kim,rohan.kim.211@example.com,VIP,Silver,Organic Search,France,Europe,Paris,2024-12-28
+CU-0212,Lucas Clark,lucas.clark.212@example.com,Consumer,Gold,In-Store,UK,Europe,London,2024-12-26
+CU-0213,Olivia Garcia,olivia.garcia.213@example.com,Consumer,Silver,In-Store,Singapore,Asia Pacific,Singapore,2024-08-17
+CU-0214,Amelia Kim,amelia.kim.214@example.com,Consumer,Silver,In-Store,UK,Europe,London,2025-08-10
+CU-0215,Chloe Clark,chloe.clark.215@example.com,Corporate,Platinum,Email,Japan,Asia Pacific,Tokyo,2024-01-27
+CU-0216,Ava Chen,ava.chen.216@example.com,Consumer,Silver,Organic Search,UK,Europe,London,2024-11-12
+CU-0217,Ethan Garcia,ethan.garcia.217@example.com,Consumer,Bronze,Organic Search,Australia,Asia Pacific,Sydney,2025-02-14
+CU-0218,Noah Young,noah.young.218@example.com,Corporate,Silver,Referral,Japan,Asia Pacific,Tokyo,2024-08-08
+CU-0219,Mia Chen,mia.chen.219@example.com,VIP,Platinum,In-Store,Germany,Europe,Berlin,2024-11-15
+CU-0220,Chloe Johnson,chloe.johnson.220@example.com,Consumer,Gold,Organic Search,USA,North America,New York,2024-06-08
+CU-0221,Rohan Johnson,rohan.johnson.221@example.com,VIP,Platinum,In-Store,UK,Europe,London,2025-03-29
+CU-0222,James Moore,james.moore.222@example.com,Corporate,Bronze,Email,UK,Europe,London,2024-08-08
+CU-0223,Harper Kim,harper.kim.223@example.com,Corporate,Platinum,Email,UK,Europe,London,2025-05-13
+CU-0224,Liam Davis,liam.davis.224@example.com,Consumer,Bronze,Email,France,Europe,Paris,2024-02-26
+CU-0225,Olivia Garcia,olivia.garcia.225@example.com,Consumer,Bronze,Organic Search,UK,Europe,London,2024-10-23
+CU-0226,Evelyn Young,evelyn.young.226@example.com,Consumer,Silver,In-Store,France,Europe,Paris,2024-06-28
+CU-0227,Amina Davis,amina.davis.227@example.com,VIP,Bronze,Referral,Japan,Asia Pacific,Tokyo,2025-07-26
+CU-0228,Daniel Smith,daniel.smith.228@example.com,Corporate,Bronze,Email,France,Europe,Paris,2024-01-20
+CU-0229,Benjamin Moore,benjamin.moore.229@example.com,VIP,Silver,Organic Search,Australia,Asia Pacific,Sydney,2025-02-18
+CU-0230,Elijah Patel,elijah.patel.230@example.com,Corporate,Silver,Email,Germany,Europe,Berlin,2024-06-24
+CU-0231,Noah Moore,noah.moore.231@example.com,Corporate,Gold,Referral,USA,North America,Seattle,2024-09-06
+CU-0232,Aiden Johnson,aiden.johnson.232@example.com,VIP,Platinum,Email,France,Europe,Paris,2024-11-13
+CU-0233,Ethan Johnson,ethan.johnson.233@example.com,Corporate,Gold,Paid Social,Japan,Asia Pacific,Tokyo,2024-04-26
+CU-0234,Amelia Taylor,amelia.taylor.234@example.com,Consumer,Bronze,Email,USA,North America,Chicago,2024-08-29
+CU-0235,Olivia Chen,olivia.chen.235@example.com,VIP,Platinum,Referral,Australia,Asia Pacific,Sydney,2024-06-05
+CU-0236,James Jones,james.jones.236@example.com,VIP,Gold,In-Store,Australia,Asia Pacific,Sydney,2025-04-04
+CU-0237,Mia Lewis,mia.lewis.237@example.com,Corporate,Bronze,Referral,Germany,Europe,Berlin,2024-06-03
+CU-0238,James Lewis,james.lewis.238@example.com,Corporate,Bronze,Email,UK,Europe,London,2024-10-08
+CU-0239,Aiden Johnson,aiden.johnson.239@example.com,Corporate,Bronze,Organic Search,UK,Europe,London,2025-04-17
+CU-0240,Amelia Martinez,amelia.martinez.240@example.com,Corporate,Gold,In-Store,USA,North America,Seattle,2024-04-02
+CU-0241,Elijah Lee,elijah.lee.241@example.com,VIP,Silver,In-Store,Australia,Asia Pacific,Sydney,2025-07-21
+CU-0242,Zara Miller,zara.miller.242@example.com,Corporate,Bronze,Organic Search,Germany,Europe,Berlin,2025-05-02
+CU-0243,James Kim,james.kim.243@example.com,Corporate,Platinum,Paid Social,Germany,Europe,Berlin,2024-03-27
+CU-0244,Liam Davis,liam.davis.244@example.com,Corporate,Gold,In-Store,Singapore,Asia Pacific,Singapore,2025-03-25
+CU-0245,Ethan Taylor,ethan.taylor.245@example.com,Corporate,Silver,Email,Germany,Europe,Berlin,2024-10-16
+CU-0246,Rohan Clark,rohan.clark.246@example.com,Consumer,Silver,Organic Search,USA,North America,New York,2024-12-08
+CU-0247,Aria Walker,aria.walker.247@example.com,Consumer,Platinum,In-Store,France,Europe,Paris,2024-10-17
+CU-0248,Sophia Anderson,sophia.anderson.248@example.com,VIP,Platinum,Email,USA,North America,Seattle,2025-08-19
+CU-0249,Lucas Lewis,lucas.lewis.249@example.com,Corporate,Platinum,Organic Search,France,Europe,Paris,2024-05-12
+CU-0250,Lucas Brown,lucas.brown.250@example.com,Consumer,Platinum,In-Store,France,Europe,Paris,2024-12-02

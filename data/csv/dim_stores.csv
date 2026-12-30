@@ -1,0 +1,9 @@
+store_id,store_name,store_type,region,city,manager_name,sq_ft,employee_count,monthly_rent_usd
+ST-001,Online Storefront (Global),Online,North America,Seattle,Maya Lin,0,24,0.0
+ST-002,Downtown Flagship NYC,Flagship,North America,New York,Carlos Mendez,18500,42,32000.0
+ST-003,Chicago Loop Outlet,Mall Retail,North America,Chicago,Hannah Brooks,9200,19,14500.0
+ST-004,London Oxford Hub,Flagship,Europe,London,Oliver Grant,15000,35,28500.0
+ST-005,Berlin Mitte Store,Mall Retail,Europe,Berlin,Lena Weber,8400,16,12800.0
+ST-006,Singapore Marina Bay,Flagship,Asia Pacific,Singapore,Wei Chen,14200,31,26000.0
+ST-007,Tokyo Shibuya Concept,Mall Retail,Asia Pacific,Tokyo,Kenji Sato,7800,18,19000.0
+ST-008,Online Storefront (APAC),Online,Asia Pacific,Sydney,Priya Nair,0,15,0.0

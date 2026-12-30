@@ -1,0 +1,21 @@
+product_id,sku,product_name,category,sub_category,brand,supplier_id,unit_cost,unit_price,reorder_level
+PR-001,SKU-EL-101,Noise-Canceling Wireless Headphones,Electronics,Audio,SoundCoreX,SUP-01,95.0,199.0,40
+PR-002,SKU-EL-102,4K USB-C Docking Station,Electronics,Accessories,PortFlow,SUP-01,58.0,129.0,35
+PR-003,SKU-EL-103,Mechanical Tactile Keyboard,Electronics,Peripherals,KeyCraft,SUP-01,45.0,109.0,45
+PR-004,SKU-EL-104,27-Inch IPS QHD Monitor,Electronics,Displays,VisionPeak,SUP-01,185.0,329.0,20
+PR-005,SKU-EL-105,Smart Fitness Watch Pro,Electronics,Wearables,PulseTrack,SUP-01,110.0,249.0,30
+PR-006,SKU-HK-201,Espresso Barista Machine,Home & Kitchen,Appliances,BrewMaster,SUP-06,160.0,349.0,18
+PR-007,SKU-HK-202,Digital Air Fryer 6L,Home & Kitchen,Appliances,CrispChef,SUP-02,52.0,119.0,35
+PR-008,SKU-HK-203,Insulated Steel Tumbler Set,Home & Kitchen,Drinkware,ThermoPeak,SUP-02,12.0,34.0,75
+PR-009,SKU-HK-204,HEPA Smart Air Purifier,Home & Kitchen,Climate,PureBreeze,SUP-02,85.0,179.0,25
+PR-010,SKU-AP-301,Waterproof Commuter Jacket,Apparel,Outerwear,NorthTrail,SUP-03,48.0,135.0,30
+PR-011,SKU-AP-302,Merino Crewneck Sweater,Apparel,Knitwear,LoomCraft,SUP-03,32.0,89.0,40
+PR-012,SKU-AP-303,All-Terrain Running Shoes,Apparel,Footwear,StrideLab,SUP-05,44.0,125.0,45
+PR-013,SKU-OF-401,Ergonomic Mesh Office Chair,Office Supplies,Furniture,PosturePro,SUP-04,145.0,299.0,15
+PR-014,SKU-OF-402,Dual-Motor Standing Desk Frame,Office Supplies,Furniture,ElevateWork,SUP-04,190.0,389.0,12
+PR-015,SKU-OF-403,LED Architect Desk Lamp,Office Supplies,Lighting,LumenDesk,SUP-04,21.0,54.0,50
+PR-016,SKU-SP-501,Adjustable Dumbbell Pair (24kg),Sports,Strength,IronFlex,SUP-05,92.0,215.0,20
+PR-017,SKU-SP-502,Non-Slip Cork Yoga Mat,Sports,Fitness,ZenForm,SUP-05,18.0,49.0,60
+PR-018,SKU-SP-503,Carbon Trekking Poles,Sports,Outdoor,PeakGear,SUP-05,29.0,75.0,35
+PR-019,SKU-EL-106,Portable SSD 2TB NVMe,Electronics,Storage,FlashVault,SUP-01,88.0,189.0,30
+PR-020,SKU-HK-205,Pour-Over Electric Kettle,Home & Kitchen,Appliances,BrewMaster,SUP-06,34.0,79.0,40
